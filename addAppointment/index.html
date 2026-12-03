@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment</title>
+  <style>
+    body { 
+    font-family: Arial, sans-serif; 
+    background: #f4f6f9; 
+    
+    }
+
+    .container { 
+    width: 400px; 
+    margin: 50px auto; 
+    backdrop-filter: blur(20px);
+    padding: 20px;
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    border: 2px solid white;
+   
+  
+    }
+
+    h2 { 
+    text-align: center; 
+    }
+
+    label { 
+    display: block; margin-top: 10px; 
+    }
+
+    input, select, textarea, button { 
+    width: 100%; padding: 8px; margin-top: 5px; 
+    }
+
+    button { 
+    background: #28a745; 
+    color: #fff; 
+    border: none; 
+    cursor: pointer; 
+    border-radius: 10px;
+    }
+
+    button:hover { 
+    background: #218838;
+    font-family: 'Courier New', Courier, monospace; 
+    }
+  </style>
+  
+</head>
+<body style="background: url(doctor-appointment.jpg);">
+  <div class="container";>
+    <h2>Book Appointment</h2>
+    <form action="doctor_appointment.php" method="POST">
+      <label>Select Doctor</label>
+      <select name="SelectDoctor" required>
+        <option value="">-- Select Doctor --</option>
+             <option value="Dr.Vinura">Dr.Vinura Sandaruwan</option>
+             <option value="Dr.Malsha">Dr.Malsha Shehan</option>
+             <option value="Dr.Anjula">Dr.Anjula Maduwantha</option>
+             <option value="Dr.Thisal">Dr.Thisal Chathugeeth</option>
+             <option value="Dr.Matheesha">Dr.Matheesha Pathirana</option>  
+      </select>
+      
+      <label for="date">Choose Date</label>
+      <input type="date" id="date" name="appointment_date" required>
+
+      <label for="time">Choose Time</label>
+      <input type="time" id="time"  name="appointment_time" required>
+
+      <label for="reason">Reason for Appointment</label>
+      <textarea name="reason" id="reason" required></textarea>
+
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+</body>
+</html>

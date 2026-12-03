@@ -1,0 +1,7 @@
+body{
+    display: flex;
+    justify-items: center;
+}
+#header{
+    width: 100%;
+}

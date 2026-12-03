@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Lab Test Request</title>
+    <style>
+        body 
+        {   font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #f8f9fa, #d0e6f7);
+            background-image: url(Lab_01.jpg);
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .form-container 
+        {
+        /* background-color: rgba(255, 255, 255, 0.9); White with 90% opacity */
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        width: 350px;
+        margin-right: -40%;
+        backdrop-filter: blur(20px);
+        }
+        h2  
+        {
+            text-align: center;
+            color: hwb(196 10% 55%);
+            margin-bottom: 25px;
+            
+        }
+        form { width: 300px; margin: auto; }
+        input, select, textarea 
+        {   width: 100%;
+            padding: 12px 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+        button 
+        {
+            width: 100%;
+            padding: 12px;
+            background-color: #006080;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            display: inline-block;
+        }
+        .btn 
+        {
+            display: inline-block;
+            width: 92%;
+            padding: 12px;
+            background-color: #ff6600;
+            color: white;
+            font-size: 16px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        
+    </style>
+</head>
+<body> 
+    <!-- For classes use "." -->
+    <div class="form-container">
+    <h2>Request a Lab Test</h2>
+    <form id="Test_01" method="POST" action="AddReq.php">
+        Patient_ID:<input type="text" id="patient_id" name="patient_id" required> <br><br>
+        Report_Type:<select id="test_type" name="test_type" required>
+            <option value="MRI"> MRI</option>
+            <option value="X-Ray">X-Ray</option>
+            <option value="B_Test">Blood Test</option>
+        </select>
+        Notes:<input type="text" id="notes" name="notes" placeholder="Enter any special instructions!">
+
+        <button type="submit">Save</button>
+
+       <a href="/updateLabReport" class="btn">Update</a>
+       <a href="/deleteLabReport" class="btn">Delete</a>
+       <a href="/viewLabReport" class="btn">View</a>
+       
+
+    </form>
+    </div>
+
+    </body>
+</html>

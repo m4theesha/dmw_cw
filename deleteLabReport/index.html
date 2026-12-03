@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Delete Lab Request Details</title>
+    <style>
+        body 
+        {
+            display: flex;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #f8f9fa, #d0e6f7);
+            background-image: url(Delete.webp);
+            background-size: cover;
+            align-items: center;
+            height: 100vh;
+        }
+        form 
+        {
+            width: 300px;
+            margin: auto;
+        }
+
+        input,
+        select,
+        textarea 
+        {
+            width: 100%;
+            padding: 12px 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 14px;
+            transition: all 0.3s ease;
+
+        }
+        .Delete {
+            position: absolute;
+            right: 0;
+            height: fit-content;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            width: 350px;
+            backdrop-filter: blur(20px);
+            justify-self: right;
+            margin-right: 100px;
+        
+        }
+        button
+        {
+            width: 100%;
+            padding: 12px;
+            background-color: #006080;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+        .btn 
+        {
+            display: inline-block;
+            width: 92%;
+            padding: 12px;
+            background-color: #ff6600;
+            color: white;
+            font-size: 16px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="Delete">
+        <h2>Delete Patient Record</h2>
+
+        <!-- Delete part in form -->
+        <form method="post" action="delete.php">
+            Patient ID: <input type="text" name="patient_id" required>
+            <!-- <input type="submit" name="delete" value="Delete"> -->
+             <button type="submit" name="delete" onclick="return confirmDelete()">Delete</button>
+
+             <a href="/addLabReport" class="btn">Back</a>
+        </form>
+    </div>
+
+    <script>
+    function confirmDelete() 
+    {
+        return confirm("Are you sure you want to delete this record?");
+    }
+    </script>
+</body>
+    
+</html>

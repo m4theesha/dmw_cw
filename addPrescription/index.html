@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1 id="h1">Add Prescription</h1>
+        <link rel="stylesheet" href="addPrescription.css">
+    </head>
+    
+    <body>
+        <form method="POST" action="addPrescription.php">
+            
+            <div id="div1">
+                <label>Patient Name :</label>
+                <input type="text" id="patient_name" name="patient_name"><br><br>
+                
+                <label>Doctor Name :</label>
+                <input type="text" id="doctor_name" name="doctor_name"><br><br>
+
+                <label>Medicine Name :</label>
+                <select name="medicine_name" id="medicine_name"required>
+                    <option value="">-- Select Medicine --</option>
+                    <option value="Paracetamol">Paracetamol</option>
+                    <option value="Amoxicillin">Amoxicillin</option>
+                    <option value="Ibuprofen">Ibuprofen</option>
+                    <option value="Cough Syrup">Cough Syrup</option>
+                    <option value="Vitamin C">Vitamin C</option>
+                </select><br><br>
+
+                <label>Dosage :</label>
+                <input type="text" id="dosage" name="dosage"><br><br>
+
+                <label>Duration :</label>
+                <input type="text" id="duration" name="duration"><br><br>
+            </div>
+                <button type="submit" name="Add">Add</button>
+                <button onclick="window.location.href='/updatePrescription'">Update</button>
+                <button onclick="window.location.href='/deletePrescription'">Delete</button>
+                <button onclick="window.location.href='/doctorDashboard'">Back</button>
+            
+        </form>
+    <body>
+</html>

@@ -1,0 +1,60 @@
+/* Simple CSS for Lab Report Generator */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #b5bac2;
+  margin: 2px;
+  position:relative;
+  
+  background: url(docterimage.jpg);
+  background-size:cover;
+}
+body
+
+h2 {
+  text-align: center;
+  color: #fffdfd;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+  background: #b9adad;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  backdrop-filter: blur(12px);
+}
+
+h3 {
+  margin-top: 15px;
+  color: #444;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="datetime-local"] {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1e40af;
+}

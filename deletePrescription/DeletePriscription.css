@@ -1,0 +1,47 @@
+*{
+    font-family: 'poppins',sans-serif;
+
+}
+
+body{
+    background-color: #b2c5ca;
+    background: url(Gemini_Generated_Image_l4dwlcl4dwlcl4dw.png)no-repeat;
+    background-size: cover;
+
+}
+form{
+    width: fit-content;
+    height: fit-content;
+    background-color:#ffffff70;
+    justify-self: center;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #9b9c8b;
+    backdrop-filter: blur(12px);
+    margin-top: 40px;
+}
+input{
+    border-radius: 4px;
+    border: 1px solid #acacac;
+
+}
+button{
+    height: 30px;
+    width: 90px;
+    border: 1px solid #03172b;
+    background-color: #082447;
+    color: white;
+    border-radius: 6px;
+    transition: 200ms;
+    margin: 25px;
+}
+button:hover{
+    scale: 1.05;
+}
+
+h1{
+    text-align: center;
+    color: #ffffff;
+    margin-top: 100px;
+    
+}
